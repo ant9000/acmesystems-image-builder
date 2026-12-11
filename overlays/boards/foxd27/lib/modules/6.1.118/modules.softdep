@@ -1,1 +1,4 @@
 # Soft dependencies extracted from modules themselves.
+softdep libcrc32c pre: crc32c
+softdep xt_LOG pre: nf_log_syslog
+softdep xt_NFLOG pre: nfnetlink_log

@@ -1,4 +1,5 @@
 kernel/kernel/configs.ko
+kernel/mm/zsmalloc.ko
 kernel/fs/binfmt_script.ko
 kernel/fs/binfmt_elf.ko
 kernel/fs/mbcache.ko
@@ -120,6 +121,7 @@ kernel/drivers/base/regmap/regmap-spi.ko
 kernel/drivers/base/regmap/regmap-mmio.ko
 kernel/drivers/block/brd.ko
 kernel/drivers/block/loop.ko
+kernel/drivers/block/zram/zram.ko
 kernel/drivers/misc/atmel-ssc.ko
 kernel/drivers/misc/eeprom/at24.ko
 kernel/drivers/mfd/act8945a.ko
@@ -223,6 +225,8 @@ kernel/drivers/media/platform/atmel/atmel-isi.ko
 kernel/drivers/media/platform/atmel/atmel-isc-common.ko
 kernel/drivers/media/platform/atmel/atmel-isc.ko
 kernel/drivers/pps/pps_core.ko
+kernel/drivers/pps/clients/pps-ldisc.ko
+kernel/drivers/pps/clients/pps-gpio.ko
 kernel/drivers/ptp/ptp.ko
 kernel/drivers/power/reset/at91-poweroff.ko
 kernel/drivers/power/reset/at91-reset.ko
